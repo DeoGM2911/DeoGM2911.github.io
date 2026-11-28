@@ -1,6 +1,6 @@
 # Academic personal website
 
-A responsive academic website for Dung Dinh Tran, an undergraduate researcher applying to PhD programs. It includes a home page and three dedicated project pages.
+A lightweight academic website for Dung Dinh Tran, an undergraduate researcher applying to PhD programs. Its simple, text-first layout is inspired by the al-folio example while keeping this repository dependency-free. It includes a home page and three dedicated project pages.
 
 Edit `index.html` and the files in `projects/` to update biographical details and research results. The site draws on the resume, statement of purpose, and transcript in the ignored `documents/` directory, plus public GitHub repositories. Those source documents are not deployed. There is no publications section.
 
