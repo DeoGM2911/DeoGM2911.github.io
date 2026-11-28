@@ -28,7 +28,7 @@ h1, h2, h3, p { margin-top: 0; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--link); }
 .nav a[aria-current="page"] { font-weight: 600; }
 
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) 215px; gap: 54px; padding: 56px 0 52px; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 215px; gap: 44px; padding: 38px 0 32px; }
 .eyebrow { margin-bottom: 8px; color: var(--muted); font-size: 13px; }
 .eyebrow span { padding: 0 6px; color: #a5afb5; }
 .hero h1 { margin-bottom: 15px; color: #22282c; font-size: clamp(31px, 4vw, 39px); font-weight: 600; line-height: 1.25; letter-spacing: -.035em; }
@@ -36,11 +36,9 @@ h1, h2, h3, p { margin-top: 0; }
 .hero-links { display: flex; flex-wrap: wrap; gap: 10px 21px; font-size: 14px; }
 .hero-links a { text-decoration: none; }
 .hero-links a:hover { text-decoration: underline; }
-.hero-aside { padding-left: 22px; border-left: 1px solid var(--line); }
-.profile-photo { display: block; width: 100%; height: 260px; margin-bottom: 17px; border: 1px solid var(--line); object-fit: cover; object-position: center 20%; }
-.aside-heading { margin-bottom: 14px; font-size: 13px; font-weight: 700; }
+.hero-aside { align-self: start; }
+.profile-photo { display: block; width: 100%; height: 240px; border: 1px solid var(--line); object-fit: cover; object-position: center 20%; }
 dl { margin: 0; }
-.hero-aside dl div { margin-bottom: 13px; }
 dt { color: var(--muted); font-size: 12px; }
 dd { margin: 0; font-size: 13px; line-height: 1.5; }
 
@@ -120,22 +118,22 @@ dd { margin: 0; font-size: 13px; line-height: 1.5; }
 .project-pagination a:hover { text-decoration: underline; }
 
 @media (max-width: 760px) {
-  .hero { grid-template-columns: 1fr; gap: 27px; }
-  .hero-aside { padding: 17px 0 0; border-left: 0; border-top: 1px solid var(--line); }
-  .profile-photo { width: 215px; max-width: 100%; }
-  .hero-aside dl { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
   .interest-grid { grid-template-columns: 1fr; gap: 12px; }
   .project-page-layout { grid-template-columns: 1fr; gap: 20px; }
   .project-sidebar dl { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
+}
+
+@media (max-width: 680px) {
+  .hero { grid-template-columns: 1fr; gap: 20px; }
+  .profile-photo { width: 180px; max-width: 100%; height: 215px; }
 }
 
 @media (max-width: 520px) {
   .site-wrap { width: min(100% - 36px, 920px); }
   .site-header { align-items: flex-start; flex-direction: column; justify-content: center; gap: 4px; padding: 14px 0; }
   .nav { gap: 4px 17px; }
-  .hero { padding: 37px 0; }
+  .hero { padding: 32px 0; }
   .hero h1 { font-size: 31px; }
-  .hero-aside dl { grid-template-columns: 1fr; }
   .content-section, .contact-section { padding: 31px 0 35px; }
   .project-row { grid-template-columns: 1fr; gap: 2px; }
   .project-count { display: none; }
