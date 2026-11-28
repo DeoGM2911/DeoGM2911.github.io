@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="VeriACT is Dung Dinh Tran's action-grounded verification framework for interactive visual reasoning.">
+  <title>VeriACT | Dung Dinh Tran</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-wrap">
+    <header class="site-header">
+      <a class="brand" href="../index.html">Dung Dinh Tran<span class="brand-mark">.</span></a>
+      <nav class="nav" aria-label="Main navigation"><a href="../index.html#about">About</a><a href="../index.html#projects" aria-current="page">Research</a><a href="../index.html#contact">Contact</a></nav>
+    </header>
+    <main id="main">
+      <div class="breadcrumb"><a href="../index.html#projects">← All projects</a><span>/</span><span>Project 02</span></div>
+      <header class="project-hero">
+        <p class="eyebrow">Research project <span aria-hidden="true">/</span> 02</p>
+        <h1>VeriACT:<br><em>Visual Agent Verification</em></h1>
+        <p class="project-deck">An action-grounded framework that asks visual agents to predict what an action will do, check what actually happened, and revise their plans when the two disagree.</p>
+        <a class="inline-link project-code-link" href="https://github.com/DeoGM2911/VeriACT">Explore the code <span aria-hidden="true">↗</span></a>
+      </header>
+      <figure class="project-figure"><img src="../assets/veriact-overview.png" alt="Diagram of the VeriACT loop: act with an expectation, observe the environment, verify the outcome using controller evidence, update the plan when needed, then act again."><figcaption>The VeriACT action, observation, verification, and update cycle. Figure from the project repository.</figcaption></figure>
+      <div class="project-page-layout">
+        <aside class="project-sidebar" aria-label="Project details">
+          <dl>
+            <div><dt>Role</dt><dd>Research Lead</dd></div>
+            <div><dt>Supervisor</dt><dd>Prof. Yu-Wing Tai</dd></div>
+            <div><dt>Institution</dt><dd>Dartmouth College</dd></div>
+            <div><dt>When</dt><dd>Jun – Oct 2026</dd></div>
+            <div><dt>Benchmark</dt><dd>ARC-AGI-3</dd></div>
+          </dl>
+        </aside>
+        <div class="project-story">
+          <section aria-labelledby="question-title"><p class="story-index">01 / The question</p><h2 id="question-title">Can an agent learn from what just happened?</h2><p>Interactive visual tasks require an agent to reason about how its actions change an environment. In baseline traces, I saw agents overlook outcomes, repeat ineffective actions, and continue with plans that no longer matched what they observed.</p></section>
+          <section aria-labelledby="approach-title"><p class="story-index">02 / The approach</p><h2 id="approach-title">Make verification part of the loop</h2><p>VeriACT requires an agent to state a testable expectation before acting. On the next turn, it compares the observed transition with that expectation and with controller-provided evidence, then updates its understanding or replans when needed.</p></section>
+          <section aria-labelledby="contribution-title"><p class="story-index">03 / My work</p><h2 id="contribution-title">From baseline to evaluation</h2><p>I built a baseline harness for ARC-AGI-3, analyzed model reasoning traces, designed and implemented the verification framework, and evaluated it against the baseline using the same model and task settings.</p></section>
+          <section aria-labelledby="results-title"><p class="story-index">04 / Results</p><h2 id="results-title">More progress, fewer environment actions</h2><p>Across 13 ARC-AGI-3 games with Qwen3.8-27B, mean Relative Human Action Efficiency rose from 1.72 to 6.36, and completed levels increased from 9 to 14 compared with the baseline. On the five levels both systems completed, VeriACT used 104 actions versus 156 for the control. Verification required more model inference, so the result reflects a trade-off between reasoning cost and environment efficiency.</p></section>
+        </div>
+      </div>
+      <nav class="project-pagination" aria-label="Project navigation"><a href="image-editing.html">← Previous project</a><a href="ldaseg.html">Next project <span aria-hidden="true">↗</span></a></nav>
+    </main>
+    <footer class="site-footer"><span>© Dung Dinh Tran</span><span>Dartmouth College · Class of 2027</span><a href="../index.html#contact">Contact ↗</a></footer>
+  </div>
+</body>
+</html>

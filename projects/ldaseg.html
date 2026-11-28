@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="LDASeg is a latent diffusion course project for ambiguous medical image segmentation by Dung Dinh Tran and collaborators.">
+  <title>LDASeg | Dung Dinh Tran</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-wrap">
+    <header class="site-header">
+      <a class="brand" href="../index.html">Dung Dinh Tran<span class="brand-mark">.</span></a>
+      <nav class="nav" aria-label="Main navigation"><a href="../index.html#about">About</a><a href="../index.html#projects" aria-current="page">Research</a><a href="../index.html#contact">Contact</a></nav>
+    </header>
+    <main id="main">
+      <div class="breadcrumb"><a href="../index.html#projects">← All projects</a><span>/</span><span>Project 03</span></div>
+      <header class="project-hero">
+        <p class="eyebrow">Course research project <span aria-hidden="true">/</span> 03</p>
+        <h1>LDASeg:<br><em>Latent Diffusion for Segmentation</em></h1>
+        <p class="project-deck">Generating multiple plausible masks for ambiguous medical images while reducing the inference cost of diffusion-based segmentation.</p>
+        <a class="inline-link project-code-link" href="https://github.com/DeoGM2911/LDASeg">Explore the code <span aria-hidden="true">↗</span></a>
+      </header>
+      <figure class="project-figure"><img src="../assets/ldaseg-overview.png" alt="Diagram of LDASeg training and inference: encode masks into a compact latent space, denoise conditioned on the medical image, and decode to segmentation masks."><figcaption>Training and inference in the LDASeg pipeline. Figure from the project repository.</figcaption></figure>
+      <div class="project-page-layout">
+        <aside class="project-sidebar" aria-label="Project details">
+          <dl>
+            <div><dt>Team</dt><dd>Dung Dinh Tran, Grant Chau, Trung Nguyen</dd></div>
+            <div><dt>Course</dt><dd>Deep Learning Generalization and Robustness</dd></div>
+            <div><dt>Institution</dt><dd>Dartmouth College</dd></div>
+            <div><dt>When</dt><dd>Jan – Mar 2026</dd></div>
+            <div><dt>Recognition</dt><dd>Best course project</dd></div>
+          </dl>
+        </aside>
+        <div class="project-story">
+          <section aria-labelledby="question-title"><p class="story-index">01 / The question</p><h2 id="question-title">How do we represent ambiguity efficiently?</h2><p>Different experts can draw different valid boundaries around a medical image feature. A segmentation model should capture that variation, but sampling many masks with pixel-space diffusion can be slow.</p></section>
+          <section aria-labelledby="approach-title"><p class="story-index">02 / The approach</p><h2 id="approach-title">Diffuse in a compact mask space</h2><p>LDASeg encodes masks into a lower-dimensional latent representation, runs diffusion there, and decodes samples back into segmentation masks. We evaluated the approach on the LIDC-IDRI lung-nodule dataset, which includes multiple annotations per image.</p></section>
+          <section aria-labelledby="contribution-title"><p class="story-index">03 / My work</p><h2 id="contribution-title">Balancing fidelity and speed</h2><p>I proposed and implemented the latent diffusion approach and tested different latent resolutions to understand how compression affects both sampling efficiency and segmentation fidelity. This was collaborative work with Grant Chau and Trung Nguyen.</p></section>
+          <section aria-labelledby="results-title"><p class="story-index">04 / Results</p><h2 id="results-title">A stronger efficiency–quality trade-off</h2><p>Under the course project’s matched evaluation settings, LDASeg reduced inference time by about 37% compared with the baseline. Generalized Energy Distance fell from 0.5790 to 0.4345, while Collective Insight rose from 0.6365 to 0.6848. Our team received the course’s best final project recognition.</p></section>
+        </div>
+      </div>
+      <nav class="project-pagination" aria-label="Project navigation"><a href="veriact.html">← Previous project</a><a href="../index.html#projects">All projects <span aria-hidden="true">↗</span></a></nav>
+    </main>
+    <footer class="site-footer"><span>© Dung Dinh Tran</span><span>Dartmouth College · Class of 2027</span><a href="../index.html#contact">Contact ↗</a></footer>
+  </div>
+</body>
+</html>

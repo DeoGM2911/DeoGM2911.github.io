@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Dung Dinh Tran's ongoing research on efficient and consistent image editing at Dartmouth College.">
+  <title>Efficient and Consistent Image Editing | Dung Dinh Tran</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-wrap">
+    <header class="site-header">
+      <a class="brand" href="../index.html">Dung Dinh Tran<span class="brand-mark">.</span></a>
+      <nav class="nav" aria-label="Main navigation"><a href="../index.html#about">About</a><a href="../index.html#projects" aria-current="page">Research</a><a href="../index.html#contact">Contact</a></nav>
+    </header>
+    <main id="main">
+      <div class="breadcrumb"><a href="../index.html#projects">← All projects</a><span>/</span><span>Project 01</span></div>
+      <header class="project-hero">
+        <p class="eyebrow">Ongoing research <span aria-hidden="true">/</span> 01</p>
+        <h1>Efficient and Consistent<br><em>Image Editing</em></h1>
+        <p class="project-deck">Investigating whether spatially local attention can reduce computation in conditional visual generation while preserving the details that should remain unchanged.</p>
+      </header>
+      <div class="project-page-layout">
+        <aside class="project-sidebar" aria-label="Project details">
+          <dl>
+            <div><dt>Role</dt><dd>Research Lead</dd></div>
+            <div><dt>Supervisor</dt><dd>Prof. Yu-Wing Tai</dd></div>
+            <div><dt>Institution</dt><dd>Dartmouth College</dd></div>
+            <div><dt>When</dt><dd>Oct 2026 – Present</dd></div>
+            <div><dt>Focus</dt><dd>Image editing, local attention, diffusion transformers</dd></div>
+          </dl>
+        </aside>
+        <div class="project-story">
+          <section aria-labelledby="question-title"><p class="story-index">01 / The question</p><h2 id="question-title">What should an edit leave alone?</h2><p>Generated image edits can alter backgrounds or fine details that the user never asked to change. At the same time, attention across every image token can be expensive. This project asks whether spatial relationships can help models focus computation where it matters while preserving the rest of the image.</p></section>
+          <section aria-labelledby="approach-title"><p class="story-index">02 / The approach</p><h2 id="approach-title">Measuring consistency and attention</h2><p>I developed an evaluation pipeline using pixel-level differences, photometric fitting, and visual feature similarity to detect unintended changes in edited images. I also analyzed attention between noisy image tokens and conditioning tokens, finding a strong local pattern that motivated experiments with local attention.</p></section>
+          <section aria-labelledby="contribution-title"><p class="story-index">03 / My work</p><h2 id="contribution-title">Testing local attention</h2><p>I designed local-attention experiments and fine-tuned FLUX.2 4B on spatially aligned depth-to-image and inpainting tasks. The goal is to understand the trade-off between computational savings and the quality and consistency of generated images.</p></section>
+          <section aria-labelledby="results-title"><p class="story-index">04 / Early findings</p><h2 id="results-title">Preliminary results</h2><p>At 512 × 512 resolution, preliminary experiments reduced inference time by 18% for depth-to-image and 33% for inpainting, with qualitative improvements in local detail preservation. This is ongoing work; the findings continue to guide further evaluation.</p></section>
+        </div>
+      </div>
+      <nav class="project-pagination" aria-label="Project navigation"><a href="../index.html#projects">← All projects</a><a href="veriact.html">Next project <span aria-hidden="true">↗</span></a></nav>
+    </main>
+    <footer class="site-footer"><span>© Dung Dinh Tran</span><span>Dartmouth College · Class of 2027</span><a href="../index.html#contact">Contact ↗</a></footer>
+  </div>
+</body>
+</html>

@@ -1,12 +1,12 @@
 import { readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 
-const pages = ['index.html', 'projects/research-assistant.html', 'projects/independent-study.html'];
+const pages = ['index.html', 'projects/image-editing.html', 'projects/veriact.html', 'projects/ldaseg.html'];
 const root = path.resolve('dist');
 
 for (const page of pages) {
   const source = await readFile(path.join(root, page), 'utf8');
-  const links = [...source.matchAll(/\bhref="([^"]+)"/g)].map((match) => match[1]);
+  const links = [...source.matchAll(/\b(?:href|src)="([^"]+)"/g)].map((match) => match[1]);
   for (const href of links) {
     if (/^(mailto:|https?:)/.test(href)) continue;
     const [relativeFile, fragment] = href.split('#');
@@ -20,4 +20,4 @@ for (const page of pages) {
   }
 }
 
-console.log('All internal links and anchors resolve.');
+console.log('All internal links, assets, and anchors resolve.');
