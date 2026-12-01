@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>DT monogram</title>
   <rect width="64" height="64" rx="12" fill="#006c85"/>
-  <path d="M17 21h30M23 21l9 23 9-23M32 44v5" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M14 48V16h8c10 0 16 6 16 16s-6 16-16 16H14" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M36 17h17M44.5 17v31" fill="none" stroke="#f0c989" stroke-width="4.6" stroke-linecap="square"/>
 </svg>
