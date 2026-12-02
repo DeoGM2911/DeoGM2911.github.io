@@ -69,8 +69,6 @@ dd { margin: 0; font-size: 13px; line-height: 1.5; }
 .project-actions { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 8px; font-size: 12px; }
 .project-actions a { text-decoration: none; }
 .project-actions a:hover { text-decoration: underline; }
-.additional-work { max-width: 770px; padding-top: 20px; }
-.additional-work > p:last-child { margin: 0; color: var(--muted); font-size: 13px; }
 
 .section-lede { margin-bottom: 14px; }
 .interest-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin: 0; padding: 0; list-style: none; }
