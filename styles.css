@@ -32,7 +32,8 @@ h1, h2, h3, p { margin-top: 0; }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) 215px; gap: 44px; padding: 38px 0 32px; }
 .eyebrow { margin-bottom: 8px; color: var(--muted); font-size: 13px; }
 .eyebrow span { padding: 0 6px; color: #a5afb5; }
-.hero h1 { margin-bottom: 15px; color: #22282c; font-size: clamp(31px, 4vw, 39px); font-weight: 600; line-height: 1.25; letter-spacing: -.035em; }
+.hero h1 { margin-bottom: 4px; color: #22282c; font-size: clamp(31px, 4vw, 39px); font-weight: 600; line-height: 1.25; letter-spacing: -.035em; }
+.name-note { margin-bottom: 14px; color: var(--muted); font-size: 14px; }
 .hero-intro { max-width: 650px; margin-bottom: 17px; font-size: 16px; line-height: 1.8; }
 .hero-links { display: flex; flex-wrap: wrap; gap: 10px 21px; font-size: 14px; }
 .hero-links a { text-decoration: none; }
